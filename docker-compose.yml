@@ -1,0 +1,23 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        - NEXT_PUBLIC_SITE_URL
+        - NEXT_PUBLIC_CONTACT_EMAIL
+        - NEXT_PUBLIC_ISTANAQURBAN_URL
+        - NEXT_PUBLIC_FALA_POS_URL
+        - NEXT_PUBLIC_FALA_AI_URL
+        - NEXT_PUBLIC_FALA_AI_GITHUB_URL
+    ports:
+      - "127.0.0.1:3200:3000"
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 30s
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      NODE_ENV: production

@@ -1,0 +1,6 @@
+.next
+.qa
+test-results
+pnpm-lock.yaml
+node_modules
+next-env.d.ts

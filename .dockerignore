@@ -1,0 +1,13 @@
+node_modules
+.next
+.pnpm-store
+.git
+.env*
+.qa
+docs
+tests
+playwright*
+test-results
+*.tsbuildinfo
+*.log
+.DS_Store
